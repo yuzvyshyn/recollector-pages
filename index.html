@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recollector | Offline Vocabulary Trainer</title>
+    <meta
+      name="description"
+      content="Recollector is an offline-first vocabulary trainer for iPhone. Build your own word library, review with spaced repetition, and keep your data on-device."
+    />
+    <meta name="theme-color" content="#FDFBF7" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container site-header__inner">
+          <a class="brand" href="./">
+            <span class="brand__mark">R</span>
+            <span class="brand__text">
+              <span class="brand__title">Recollector</span>
+              <span class="brand__subtitle">Offline vocabulary trainer</span>
+            </span>
+          </a>
+          <nav class="nav" aria-label="Main navigation">
+            <a href="#features" class="x-hide">Features</a>
+            <a href="#highlights" class="x-hide">Why it fits</a>
+            <a href="./support/">Support</a>
+            <a href="./privacy/">Privacy</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="container hero__grid">
+            <div class="hero__copy">
+              <span class="eyebrow">Built for personal study</span>
+              <h1>Your own word library, kept on your device.</h1>
+              <p>
+                Recollector helps you save vocabulary, organize it by topic, and review it with spaced repetition.
+                No account, no cloud lock-in, no mandatory sync.
+              </p>
+              <div class="hero__actions">
+                <a class="button" href="./privacy/">View Privacy Policy</a>
+                <a class="button-secondary" href="./support/">Open Support</a>
+              </div>
+              <div class="hero__facts" aria-label="Product highlights">
+                <div class="fact-card">
+                  <strong>Offline</strong>
+                  <span>SQLite storage on-device, no backend required.</span>
+                </div>
+                <div class="fact-card">
+                  <strong>Custom</strong>
+                  <span>Add your own words, notes, translations, and topics.</span>
+                </div>
+                <div class="fact-card">
+                  <strong>Portable</strong>
+                  <span>Export and import JSON backups anytime.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero__panel">
+              <div class="mockup" aria-label="Styled product preview">
+                <div class="mockup__status">
+                  <span>Recollector</span>
+                  <span>Local-first dashboard</span>
+                </div>
+                <div class="mockup__hero">
+                  <span class="eyebrow">Study flow</span>
+                  <h2>196 words ready</h2>
+                  <p>Review due cards first, then keep going with upcoming words when you want more practice.</p>
+                </div>
+                <div class="mockup__stats">
+                  <div class="mockup__stat">
+                    <strong>480</strong>
+                    <span>Words in your library</span>
+                  </div>
+                  <div class="mockup__stat">
+                    <strong>57%</strong>
+                    <span>Recent retention</span>
+                  </div>
+                  <div class="mockup__stat">
+                    <strong>2</strong>
+                    <span>Core review modes</span>
+                  </div>
+                </div>
+                <div class="mockup__features">
+                  <div class="mockup__feature">
+                    <strong>Topics</strong>
+                    <span>Create, rename, delete, and filter your collections.</span>
+                  </div>
+                  <div class="mockup__feature">
+                    <strong>Backups</strong>
+                    <span>Export plain JSON and restore it later.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="features">
+          <div class="container">
+            <div class="section-card">
+              <span class="eyebrow">What the app does</span>
+              <h2 class="section-heading">Designed around the actual workflow of learning words.</h2>
+              <p class="section-intro">
+                Recollector focuses on fast capture, clear review sessions, and simple control over your own data.
+              </p>
+              <div class="feature-grid" style="margin-top: 24px;">
+                <article class="feature-card">
+                  <!-- <div class="feature-card__icon">A</div> -->
+                  <h3>Add words quickly</h3>
+                  <p>Save a term, one or more translations, optional notes, and topic tags in a few seconds.</p>
+                </article>
+                <article class="feature-card">
+                  <!-- <div class="feature-card__icon">B</div> -->
+                  <h3>Review what is due</h3>
+                  <p>SM-2 based scheduling keeps difficult words coming back sooner and stable words further apart.</p>
+                </article>
+                <article class="feature-card">
+                  <!-- <div class="feature-card__icon">C</div> -->
+                  <h3>Practice with intent</h3>
+                  <p>Flashcards and typing sessions let you choose between faster recognition and harder active recall.</p>
+                </article>
+                <article class="feature-card">
+                  <!-- <div class="feature-card__icon">D</div> -->
+                  <h3>Keep topics clean</h3>
+                  <p>Filter the word list, inspect a word with a long press, and manage topic names without leaving your data messy.</p>
+                </article>
+                <article class="feature-card">
+                  <!-- <div class="feature-card__icon">E</div> -->
+                  <h3>Get reminders locally</h3>
+                  <p>Daily reminder notifications are optional and scheduled on-device. No push backend involved.</p>
+                </article>
+                <article class="feature-card">
+                  <!-- <div class="feature-card__icon">F</div> -->
+                  <h3>Own your backups</h3>
+                  <p>Export a JSON backup, keep it where you want, and import it back later without depending on a service.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="band" id="highlights">
+          <div class="container">
+            <div class="link-grid">
+              <article class="info-card info-card--accent">
+                <h2>No account required</h2>
+                <p>
+                  The app is fully usable without sign-up, login, or cloud setup. Your study flow starts immediately.
+                </p>
+              </article>
+              <article class="info-card info-card--calm">
+                <h2>Local-first by default</h2>
+                <p>
+                  Vocabulary data, topics, and review history stay on your device unless you intentionally export a backup.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-card">
+          <div class="footer-grid">
+            <div class="footer-brand">
+              <a class="brand" href="./">
+                <span class="brand__mark">R</span>
+                <span class="brand__text">
+                  <span class="brand__title">Recollector</span>
+                  <span class="brand__subtitle">Offline vocabulary trainer for iPhone</span>
+                </span>
+              </a>
+              <p class="legal-line">
+                Built for personal vocabulary study. Marketing page for App Store support, privacy, and product overview.
+              </p>
+            </div>
+            <div>
+              <p class="footer-heading">Product</p>
+              <div class="footer-links">
+                <a href="#features">Features</a>
+                <a href="#highlights">Highlights</a>
+              </div>
+            </div>
+            <div>
+              <p class="footer-heading">App Store</p>
+              <div class="footer-links">
+                <a href="./support/">Support URL</a>
+                <a href="./privacy/">Privacy Policy URL</a>
+              </div>
+            </div>
+            <div>
+              <p class="footer-heading">Repository &amp; contact</p>
+              <div class="footer-links">
+                <a href="https://github.com/yuzvyshyn/recollector-pages" rel="noreferrer">GitHub repository</a>
+                <a href="https://github.com/yuzvyshyn/recollector-pages/issues" rel="noreferrer">Issue tracker</a>
+                <a href="mailto:yuzvyshyn12@gmail.com">yuzvyshyn12@gmail.com</a>
+                <a href="https://t.me/yuzvyshyn" rel="noreferrer">Telegram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
